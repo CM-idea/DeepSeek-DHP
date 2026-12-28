@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Markdown 预览编辑",
+    "description": "在右侧边栏预览里直接看、直接改 Markdown：本地图片与内嵌 HTML 正常显示，编辑模式 Ctrl+S 写回同一个文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

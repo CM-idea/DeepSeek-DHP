@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Markdown preview and edit",
+    "description": "Show and edit Markdown in the right Sidebar: local images and inline HTML render, and the Edit mode writes the same file back with Ctrl+S.",
+    "detail": "docs/DETAIL.md"
+  }
+}

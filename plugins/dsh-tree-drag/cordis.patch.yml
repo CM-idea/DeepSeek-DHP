@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-tree-drag
+      name: '@local/dsh-tree-drag'

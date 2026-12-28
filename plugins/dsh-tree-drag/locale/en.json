@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tree drag references",
+    "description": "Drag a file or folder row from the right sidebar file tree into the message composer to insert an @ reference to its workspace-relative path.",
+    "detail": "docs/DETAIL.md"
+  }
+}

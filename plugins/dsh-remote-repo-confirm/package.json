@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-remote-repo-confirm",
+  "version": "1.3.1",
+  "private": true,
+  "type": "module",
+  "description": "Prevents rushing into remote code-repository writes (GitHub, GitLab, etc.): explicit instructions in a session pass, otherwise asks once in plain language and remembers that session's approval. Ordinary HTTP writes and LAN sends are outside its scope.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

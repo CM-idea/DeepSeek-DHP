@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Remote write confirmation",
+    "description": "Stops remote code-repository writes from rushing ahead of your consent. Only code hosts such as GitHub, GitLab, Gitee, Bitbucket, Codeberg, and self-hosted Git/Gitea count as remote repositories; ordinary HTTP API writes and LAN sends to a projector are outside its scope. If you explicitly said in this session to push, upload to the remote repository, sync/commit to the remote, merge, publish, or operate on the remote repository, the action passes; asking only to inspect or fix a bug in the remote repo is not push permission. Otherwise the guard explains in plain language what it wants to do, why it needs the remote repository, and what will change, then asks you to confirm. One approval allows later remote code-repository writes in that same session (a DSH restart asks once again). Even Full access does not skip the first confirmation. Read-only git/gh queries and all local work pass normally. The guard statically inspects shell commands, cua_run_code programs, and referenced local script files; obfuscated/computed commands, compiled binaries, and arbitrary browser/GUI clicks may not be detected. Turn this plugin off to disable the guard."
+  }
+}

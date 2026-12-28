@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Turn change totals",
+    "description": "Adds one compact chip to the copy and thumbs-up/thumbs-down action row under each finished assistant reply, showing that turn's changed-file count and its added and removed line totals, for example 3 files +21 −23. Select the chip to open a list of the changed files with each file's own +N −M; select a file row to open it in the right sidebar, and select the chip again to close the list. The numbers are read on the Client from the turn's write, edit, and apply_patch tool results, so they stay available after the Host restarts; a turn that recorded no file changes shows no chip.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- Turn change totals: a diff card carrying a plus and a minus. -->
+  <path d="M9 5.75h12.4L28 12.35v17.9a2.25 2.25 0 0 1-2.25 2.25H9a2.25 2.25 0 0 1-2.25-2.25V8A2.25 2.25 0 0 1 9 5.75Z"
+        fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M21.2 5.9v4.3a2.2 2.2 0 0 0 2.2 2.2h4.3" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M12.4 15.5h4.2M14.5 13.4v4.2" fill="none" stroke="#22a06b" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M19.4 19.6h4.2" fill="none" stroke="#d0534f" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M12.4 25.4h5.2" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M19.6 25.4h3.6" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

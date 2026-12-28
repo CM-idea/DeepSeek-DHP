@@ -1,0 +1,3 @@
+- insert:
+    - id: md-edit
+      name: '@local/dsh-md-edit'

@@ -1,0 +1,3 @@
+- insert:
+    - id: tvkuai-upload
+      name: '@local/dsh-tvkuai-upload'
