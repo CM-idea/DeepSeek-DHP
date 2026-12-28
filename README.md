@@ -40,3 +40,7 @@ node --test
 ## 状态文件
 
 `dsh-tvkuai-upload` 会在 DSH 主目录的 `storages/dsh-tvkuai-upload/known-receivers.json` 记住见过的投影仪主机名与最近地址，用于 DHCP 换地址后的重新发现；不会保存 APK 内容。该状态文件不进仓库。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 CM-idea
