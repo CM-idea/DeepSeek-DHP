@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-tvkuai-upload",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "private": true,
   "type": "module",
-  "description": "Finds a nearby 快传助手 projector receiver on the local network and sends an APK to it directly from a DSH panel; nothing is uploaded to the internet.",
+  "description": "Finds the 快传助手 receiver on a Dangbei projector (当贝投影仪) on the local network and sends an APK to it directly from a DSH panel; nothing is uploaded to the internet.",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

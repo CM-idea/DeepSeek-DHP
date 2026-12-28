@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Markdown preview and edit",
-    "description": "Show and edit Markdown in the right Sidebar: local images and inline HTML render, and the Edit mode writes the same file back with Ctrl+S.",
+    "title": "Markdown edit and tree drag",
+    "description": "Show and edit Markdown in the right Sidebar: local images and inline HTML render, and the Edit mode writes the same file back with Ctrl+S. Also drag file or folder rows from the right sidebar file tree into the composer to insert an @ reference.",
     "detail": "docs/DETAIL.md"
   }
 }

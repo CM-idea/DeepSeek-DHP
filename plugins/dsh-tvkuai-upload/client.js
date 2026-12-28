@@ -17,12 +17,12 @@ window.__ModuleLoader__.load({
 
     const ZH = {
       'trigger.label': '传投影仪',
-      'trigger.title': '发送 APK 到投影仪',
-      'panel.title': '快传投影仪',
-      'panel.subtitle': '直接发现投影仪并发送 APK',
+      'trigger.title': '发送 APK 到当贝投影仪',
+      'panel.title': '当贝投影仪快传',
+      'panel.subtitle': '直接发现当贝投影仪并发送 APK',
       'panel.close': '关闭发送面板',
       'status.detecting': '正在查找投影仪…',
-      'status.detectingHint': '正在扫描同一局域网里的快传助手接收端，通常只需几秒。',
+      'status.detectingHint': '正在扫描同一局域网里的当贝投影仪快传助手接收端，通常只需几秒。',
       'status.online': '投影仪在线',
       'status.onlineHint': '已找到可以接收 APK 的快传助手。',
       'status.offline': '未找到投影仪',
@@ -36,7 +36,7 @@ window.__ModuleLoader__.load({
       'action.refreshing': '检测中…',
       'device.headingOne': '已发现投影仪',
       'device.heading': '已发现 {count} 台投影仪，请选择一台',
-      'device.fallback': '快传助手投影仪',
+      'device.fallback': '当贝投影仪（快传助手）',
       'device.online': '在线',
       'upload.heading': '发送 APK',
       'upload.explainer': '选择文件后会立即开始发送。文件只在这台电脑和投影仪之间传输。',
@@ -80,8 +80,8 @@ window.__ModuleLoader__.load({
 
     const EN = {
       'trigger.label': 'Send to projector',
-      'trigger.title': 'Send an APK to the projector',
-      'panel.title': 'Projector upload',
+      'trigger.title': 'Send an APK to the Dangbei projector',
+      'panel.title': 'Dangbei projector quick send',
       'panel.subtitle': 'Find a projector and send an APK directly',
       'panel.close': 'Close upload panel',
       'status.detecting': 'Looking for a projector…',

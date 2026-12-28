@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-md-edit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Render and edit Markdown inside the right Sidebar preview, with local images, inline HTML, and the host theme.",
+  "description": "Render and edit Markdown inside the right Sidebar preview, and drag file or folder rows from the right sidebar file tree into the composer to insert an @ reference.",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

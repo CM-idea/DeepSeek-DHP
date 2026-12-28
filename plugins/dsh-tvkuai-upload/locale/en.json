@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Send to projector",
-    "description": "Open Send to projector at the bottom of the sidebar to automatically find a 快传助手 receiver. It remembers the projector's hostname and last address, then re-resolves the name through router DNS after DHCP moves it to a new IP or another subnet of the same router. Choose an .apk and the DSH host sends it directly to the projector on the LAN — nothing is uploaded to the internet or tvkuai.com. The projector must be on and running 快传助手; APK files only, up to 6114 MiB each."
+    "title": "Dangbei projector quick send",
+    "description": "Open Send to projector at the bottom of the sidebar to automatically find the 快传助手 receiver on a Dangbei projector (当贝投影仪). It remembers the projector's hostname and last address, then re-resolves the name through router DNS after DHCP moves it to a new IP or another subnet of the same router. Choose an .apk and the DSH host sends it directly to the Dangbei projector on the LAN — nothing is uploaded to the internet or tvkuai.com. The projector must be on and running 快传助手; APK files only, up to 6114 MiB each."
   }
 }
