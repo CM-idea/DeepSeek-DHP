@@ -43,4 +43,4 @@ node --test
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 CM-idea
+[MIT](LICENSE) © 2026 Liuyiran
